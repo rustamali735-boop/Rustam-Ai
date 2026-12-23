@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220"><meta name="description" content="Rustam AI market monitoring dashboard">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Rustam AI</title>
+</head>
+<body>
+<header><div><div class="brand">RUSTAM <span>AI</span></div><div class="sub">MARKET INTELLIGENCE · ALERTS ONLY</div></div><div id="connection" class="pill warn">Connecting…</div></header>
+<main>
+<section class="hero"><div><div class="eyebrow">SELECTED MARKET</div><select id="asset"><option value="BTCUSDT">BTC · Bitcoin</option><option value="ETHUSDT">ETH · Ethereum</option><option value="XAUUSD">XAUUSD · Gold (provider required)</option></select></div><div class="pricebox"><div id="price" class="price">—</div><div id="change" class="change">Waiting for feed</div></div></section>
+<section class="grid">
+ <article class="panel"><div class="panelhead"><span>MARKET BIAS</span><span id="biasTag" class="pill neutral">WAIT</span></div><div id="bias" class="big">Waiting for candles</div><div id="biasDetail" class="muted">Live feed not yet evaluated.</div></article>
+ <article class="panel"><div class="panelhead"><span>LIQUIDITY SWEEP</span><span id="sweepTag" class="pill neutral">MONITORING</span></div><div id="sweep" class="big">No confirmed sweep</div><div id="sweepDetail" class="muted">Watching recent swing highs/lows, wick rejection and volume.</div></article>
+</section>
+<section class="panel"><div class="panelhead"><span>TIMEFRAME SNAPSHOT</span><span class="muted">1H · 15M · 5M</span></div><div class="tfgrid"><div><small>1H TREND</small><b id="tf1h">—</b></div><div><small>15M TREND</small><b id="tf15">—</b></div><div><small>5M TREND</small><b id="tf5">—</b></div></div></section>
+<section class="panel"><div class="panelhead"><span>TRADE SETUP</span><span class="pill neutral" id="setupStatus">WAIT</span></div><div class="setupgrid"><div><small>ENTRY</small><b id="entry">—</b></div><div><small>STOP LOSS</small><b id="sl">—</b></div><div><small>TARGET</small><b id="tp">—</b></div></div><p class="muted" id="setupNote">A signal requires a candle close and retest. No order execution.</p></section>
+<section class="panel"><div class="panelhead"><span>INDICATORS</span><span class="muted">15M candle set</span></div><div class="metrics"><div><small>EMA 9</small><b id="ema9">—</b></div><div><small>EMA 21</small><b id="ema21">—</b></div><div><small>EMA 50</small><b id="ema50">—</b></div><div><small>RSI 14</small><b id="rsi">—</b></div><div><small>ATR 14</small><b id="atr">—</b></div><div><small>VOLUME</small><b id="volume">—</b></div></div></section>
+<section class="panel"><div class="panelhead"><span>LIVE LIQUIDATIONS</span><span class="muted">Binance Futures public feed</span></div><div id="liqFeed" class="feed"><div class="muted">Waiting for liquidation events…</div></div><p class="muted tiny">Liquidation prints are not proof of a directional trade. Feed availability can vary by exchange/region.</p></section>
+<section class="panel"><div class="panelhead"><span>ALERT LOG</span><button id="clear" class="ghost">Clear</button></div><div id="alerts" class="feed"><div class="muted">No alerts yet.</div></div><button id="notify" class="secondary">Enable browser notifications</button></section>
+<section class="notice"><b>Important:</b> This is a starter PWA. BTC/ETH prices and candles use public Binance feeds; liquidation events use Binance Futures. XAUUSD, whale wallet intelligence, macro/news, GPT verification and server-side 24/7 monitoring are not connected yet. Liquidity sweep detection is a technical wick/volume heuristic, not exchange-wide hidden liquidity data. Verify signals independently.</section>
+</main>
+<footer>RUSTAM AI · MANUAL EXECUTION ONLY · NOT FINANCIAL ADVICE</footer>
+<script src="app.js"></script>
+</body></html>
